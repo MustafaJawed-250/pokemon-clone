@@ -1,0 +1,659 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.navbar-1{
+    width: 100vw;
+    height: 75px;
+    background-color: #f5f5f5;
+}
+
+
+.navbar-1 li {
+border: 10px solid white;
+background-image:url(./assets/logo-pokemon-79x45.png);
+width: 100px;
+height: 70px;
+background-size: cover;
+background-repeat: no-repeat;
+
+list-style-type: none;
+padding: 9px 10px 8px;
+color: #ffffff;
+background-color: #ffffff;
+}
+
+.navbar-1 ul,
+.navbar-2 ul {
+    display: flex;
+    margin-left: 200px;
+}
+
+.navbar-1 ul :nth-child(1){
+    width: 120px;
+}
+
+.navbar-1 ul :nth-child(2){
+    background-image: url(assets/logo-pokemoncenter-79x45.png);
+}
+
+body{
+  overflow-x: hidden;
+}
+
+
+.navbar-1 ul :nth-child(3){
+background-image: url(assets/corporate-en.png);
+width: 100px;
+}
+
+.navbar-1 ul :nth-child(5){
+background-image: url(assets/pokemon-legends-z-a-176x50-en.png);
+width: 200px;
+}
+
+.navbar-1 ul :nth-child(6){
+ background-image: url(assets/community-forums-175x50-en.png);
+ width: 200px;
+}
+
+.navbar-1 ul :nth-child(4){
+    background-image: url(assets/tcg-175-en.png);
+    width: 200px;
+}
+
+
+
+
+.navbar-2{
+    background-color: #ffffff;
+    width: 150vw;
+    height: 90px;
+  ;
+}
+
+.navbar-2 li{
+    list-style: none;
+    width: 127.84px;
+    height: 87px;
+      border-radius: 3px;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.5s;
+}
+
+
+
+.navbar-2 ul :nth-child(2):hover{
+  background-color: red;
+}
+.navbar-2 ul :nth-child(3):hover{
+  background-color: green;
+}
+.navbar-2 ul :nth-child(4):hover{
+  background-color: greenyellow;
+}
+.navbar-2 ul :nth-child(5):hover{
+  background-color: darkgreen;
+}
+.navbar-2 ul :nth-child(6):hover{
+  background-color: blueviolet;
+}
+.navbar-2 ul :nth-child(7):hover{
+  background-color: purple;
+}
+
+
+
+
+
+.body{
+  width: 98.8vw;
+  background-color: #ffffff;
+  border-left: 40px solid black;
+  border-right: 40px solid black;
+  border-bottom: 40px solid black;
+  height: 2500px;
+  margin: 0px;
+ position: relative;
+}
+
+.login{
+  width: 60px;
+  height: 90.25px;
+  background-color: green;
+  border-top-right-radius: 30px; 
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  left: 0;      
+  top: 50%;      
+transform: translateX(40px);
+  z-index: 9999;
+}
+
+.login p{
+  border-bottom-right-radius: 10px;
+}
+
+.login .img{
+  transform: translateX(52px);
+}
+
+.icon{
+ width: 60px;
+  display: inline;
+height: 60px;
+border: 1px black;
+  background-color: black;
+  transform: translateY(75px) translateX(-15px);
+    margin-right: 50px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icon i{
+ width: 60px;
+  color: white;
+font-size: 1.2rem;
+}
+
+
+.login img{
+  width: 50px;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.cards-images{
+ display: grid;
+  grid-template-columns: 500px 500px;
+   margin: 0px 100px;
+   transform: translateY(100px);
+   gap: 90px;
+   grid-template-rows: 400px 400px;
+   transform: translateY(10px) translateX(100px);
+}
+
+.images{
+  width: 280px;
+  height: 280px;
+ background-size: contain;
+ background-repeat: no-repeat;
+margin: 0px;
+}
+
+.div-1{
+background-image: url(assets/div-1.png);
+  width: 578px;
+height: 323px;
+grid-column: 1 / 2;
+grid-row: 1 / 2;
+}
+
+
+.div-2{
+background-image: url(assets/div-2.png);
+
+}
+.div-3{
+background-image: url(assets/div-3.png);
+width: 200px;
+height: 200px;
+grid-column: 2 / 3;
+grid-row: 2 / 3;
+transform: translateY(-200px);
+}
+.div-4{
+background-image: url(assets/div-4.png);
+grid-column: 1 / 2;
+grid-row: 2 / 3;
+transform: translateY(-40px);
+}
+.div-5{
+background-image: url(assets/div-5.png);
+transform: translateY(-530px) translateX(300px);
+}
+.div-6{
+background-image: url(assets/div-6.png);
+transform: translateY(-480px);
+}
+
+.description{
+ font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: yellow;
+  border: 1px solid black;
+  position: absolute;
+}
+
+.description-1{
+transform:translateY(322px);
+width: 575px;
+height: 120px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+}
+.description-2{
+transform:translateY(155px);
+width: 280px;
+height: 120px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+background-color: blueviolet;
+}
+.description-3{
+transform:translateX(150px);
+width: 105px;
+height: 200px;
+/* border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px; */
+background-color: green;
+}
+.description-4{
+transform:translateY(157px);
+width: 280px;
+height: 100px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+background-color: blueviolet;
+}
+.description-5{
+transform:translateY(157px);
+width: 280px;
+height: 100px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+background-color: blueviolet;
+}
+.description-6{
+  transform:translateY(157px);
+width: 280px;
+height: 100px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+background-color: blueviolet;
+}
+
+.pokemons{
+  width: 98.8vw;
+  height: 250px;
+  border: 2px solid black;
+  transform: translateY(-400px);
+display: flex;
+overflow-x: hidden;
+}
+
+
+
+
+.featurepokemons p{
+  background-color: black;
+  color: grey;
+  font-size: 1rem;
+  transform: translateY(-400px);
+  width: 150px;
+  height: 25px;
+  margin-left: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.p{
+ border: 2px solid white;
+ width: 25%;
+ height: 100%;
+ background-color: #5a5a5a ;
+/* opacity: 0.6; */
+/* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+ filter: saturate(60%) brightness(95%) contrast(90%); */
+}
+
+
+
+.p1{
+  background-image: url(assets/p1.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.p2{
+  background-image: url(assets/p2.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.p3{
+  background-image: url(assets/p3.png);
+   background-size: contain;
+  background-repeat: no-repeat;
+
+}
+.p4{
+  background-image: url(assets/p4.png);
+   background-size: contain;
+  background-repeat: no-repeat;
+}
+.p5{
+  background-image: url(assets/p5.png);
+   background-size: contain;
+  background-repeat: no-repeat;
+
+margin-right: 77px;
+  overflow: hidden;   /* 🔥 MAIN LINE */
+  position: relative;
+  
+}
+
+.explore button{
+  width: 150px;
+  height: 50px;
+  border-radius: 10px 10px 10px 10px;
+  background-color: black;
+  color: white;
+  padding: 10px 10px 10px 10px;
+  transform: translateY(-360px) translateX(950px);
+  
+}
+
+
+
+
+
+.cards-img{
+width: 98vw;
+height: 944px;
+background-color: white;
+display: grid;
+grid-template-columns: 300px 300px 300px;
+/* margin: 0px 128px; */
+transform: translateY(-220px);
+gap: 15px;
+border-right: 69px solid black;
+}
+
+
+.cards{
+  width: 300px;
+  height: 350px;
+ color: white;
+ font-size: 0.90rem;
+  margin-right: 50px;
+  border-radius: 10px 10px 10px 10px;
+  margin-left: 170px;
+}
+
+.card1{
+background-color: red;
+transform: translateY(45px);
+}
+.img1{
+background-image: url(assets/card6.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat;
+}
+.card2{
+background-color: blueviolet;
+font-size: 1rem;
+}
+.img2{
+background-image: url(assets/card1.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat;
+}
+.card3{
+background-color: #4dad5b;
+transform: translateY(45px);
+font-size: 1rem;
+}
+.img3{
+background-image: url(assets/card2.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat
+}
+.card4{
+background-color: #ff90c4;
+transform: translateY(55px);
+font-size: 1rem;
+}
+.img4{
+background-image: url(assets/card3.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat;
+}
+.card5{
+height: 200px;
+font-size: 2.5rem;
+display: flex;
+justify-content: center;
+align-items: center;
+color: #919191;
+
+}
+
+
+.card6{
+background-color: #c7aa7a;
+transform: translateY(55px);
+font-size: 1rem;
+}
+.img6{
+background-image: url(assets/card4.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat;
+}
+.card7{
+background-color: #e6b62f;
+grid-column: 2 / 3;
+grid-row: 3 / 4;
+transform: translateY(-120px);
+font-size: 1rem;
+}
+.img7{
+background-image: url(assets/card5.png);
+width: 100%;
+height: 200px;
+background-size: contain;
+background-repeat: no-repeat;
+}
+
+.card8{
+  font-size: 1.4rem;
+  height: 180px;
+background-color: #30a7d7;
+grid-column: 3 / 4;
+grid-row: 3 / 4;
+transform: translateY(50px);
+
+
+}
+.img8{
+background-color: #ee6b2f;
+width: 100%;
+height: 80px;
+background-size: contain;
+background-repeat: no-repeat;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+
+
+.card1 h2,p{
+  margin-left: 15px;}
+.card2 h2,p{
+  margin-left: 15px;
+
+}
+.card3 h2,p{
+  margin-left: 15px;
+  
+}
+.card4 h2,p{
+  margin-left: 15px;
+  
+}
+.card5 h2,p{
+  margin-left: 15px;
+  
+}
+.card6 h2,p{
+  margin-left: 15px;
+  
+}
+.card7 h2,p{
+  margin-left: 15px;
+  
+}
+.card8 h2,p{
+  margin-left: 15px;
+  
+}
+
+
+ footer{
+ 
+  height: 700px;
+width: 100vw;
+display: flex;
+ justify-content:  center;
+align-items: first baseline;
+background: #000;
+  color: white;
+ }
+
+
+
+
+ .ecb{
+  transform: translateX(270px);
+  display: inline;
+  
+}
+
+    .ecb-h3 h2{
+color: white;
+font-size: 27px;
+margin-bottom: 10px;
+    }
+
+
+    .e{
+width: 330px;
+height: 40px;
+display: block;
+margin-bottom: 10px;
+border-radius: 10px 10px 10px 10px;
+  margin-bottom: 10px;
+    }
+
+    .c{
+      width: 150px;
+      height: 30px;
+    }
+    .b{ width: 150px;
+      height: 30px;
+    margin-bottom: 10px;}
+
+    .button button{
+      width: 130px;
+      height: 50px;
+      font-size: 1rem;
+      padding: 10px 10px 10px 10px;
+      background-color: #808080;
+      border-radius: 5px 5px 5px 5px;
+    }
+
+
+.checkboxes{
+  display: inline;
+  transform: translateX(480px);
+ width: 100%;
+ min-height: 500px;
+}
+
+.cb-h6{
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.checkboxes p{
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+ transform: translateY(-20px) translateX(10px);
+}
+
+.cb{
+ transform: scale(1.7);
+
+}
+
+
+
+.lists{
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 60px;
+  background: black;
+    color: white;
+  transform: translateY(300px) translateX(-400px);
+justify-content: space-evenly;
+gap: 100px;
+}
+
+
+.list1{
+  display: flex;
+  height: 300px;
+  flex-direction: column;
+  font-size: 1rem;
+  list-style-type: none;
+width: 250px;
+gap: 10px;
+ 
+}
+
+.list1 li{
+  font-size: 1.2rem;
+}
+
+.list2{
+   display: flex;
+  height: 100px;
+  flex-direction: column;
+  font-size: 1.2rem;
+  list-style-type: none;
+  gap: 10px;
+ width: 150px;
+}  
+
+
+
+
+
